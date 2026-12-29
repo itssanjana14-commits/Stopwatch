@@ -1,0 +1,74 @@
+body{
+    height: 100vh;
+    /* margin: 0; */
+    background: linear-gradient(black,green,blue);
+    /* height: 100vh;
+    background-image: url("https://www.shyamparivar.com/uploads/gallery/hanuman-ji-hd-wallpaper-download-for-pc1.jpg");
+    background-size:contain;
+    background-position: center;
+    background-repeat: no-repeat; */
+}
+#container{
+    text-align: center;
+}
+#stop{
+    margin-top: -100px;
+    font-size:100px;
+    color: lightpink;
+    text-shadow:5px black;
+    text-shadow: 10px 10px 10px black;
+}
+#time{
+    font-size: 100px;
+    color: lightblue;
+    /* color:chartreuse; */
+}
+.contain{
+    display:flex;
+    flex-direction:row;
+    margin-left: 40px;
+    margin-top: 100px;
+}
+#green{
+    height:35px ;
+    width: 100px;
+    background-color: greenyellow;
+    color: aliceblue;
+     border-radius: 7px;
+     margin-left:400px;
+     font-size: 25px;
+     box-shadow:10px black;
+     box-shadow: 8px 8px 8px black;
+}
+#orange{
+    height:35px ;
+    width: 100px;
+    background-color:orange;
+    color: aliceblue;
+    margin-left: 40px;
+     border-radius:7px;
+     font-size: 25px;
+     box-shadow: 8px 8px 8px black;
+}
+#pink{
+    height:35px ;
+    width: 100px;
+    background-color:darkred;
+    color: aliceblue;
+    margin-left: 40px;
+     border-radius:7px;
+     font-size: 25px;
+     box-shadow: 8px 8px 8px black;
+}
+#green:hover{
+    height:38px;
+    width: 105px;
+}
+#orange:hover{
+    height:38px;
+    width: 105px;
+}
+#pink:hover{
+    height:38px;
+    width: 105px;
+}
